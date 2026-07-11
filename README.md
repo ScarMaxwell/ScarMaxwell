@@ -8,9 +8,6 @@ I’m passionate about security architecture, hands-on systems work, and buildin
 📚 Always curious. Always building.
 
 
-`psutil` and `socket`.
-
-
 
   
 
