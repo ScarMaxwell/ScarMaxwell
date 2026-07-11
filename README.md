@@ -7,12 +7,8 @@ I’m passionate about security architecture, hands-on systems work, and buildin
 🛠️ Tools I’m learning: Python, PowerShell, Bash, Cisco, and more.
 📚 Always curious. Always building.
 
----
 
-## 👨‍💻 Scripting Projects:
-### 🐍 Python:
-
-  - [get_ipconfig](https://github.com/ScarMaxwell/ip_config) : A cross-platform IP configuration tool that outputs IPv4, IPv6, MAC, netmask, and broadcast info using `psutil` and `socket`.
+`psutil` and `socket`.
 
 
 
