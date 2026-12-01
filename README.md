@@ -4,7 +4,7 @@
 
 I’m passionate about security architecture, hands-on systems work, and building tools that improve processes. I’m currently sharpening my skills with python, while working on personal homelab projects.
 
-🛠️ Tools I’m learning: Python, Powershell, Bash
+🛠️ Tools I’m learning: Python, Powershell, Bash  
 👷‍♀️ Working On: GitHub Skills
 
 
