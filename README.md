@@ -1,11 +1,10 @@
-# Hi, I'm Scar!
+# Hi, I'm Scarlett, but most call me Scar!
 
-💻 I'm a Management Information Systems student at [Wichita State University](https://www.linkedin.com/in/scarmaxwell), focused on specializing in cybersecurity.
+💻 I recently graduated from Wichita State University with a Management Information Systems degree with a focused on specializing in cybersecurity.
 
-I’m passionate about security architecture, hands-on systems work, and building tools that solve real problems. I’m currently sharpening my skills through certs like Network+, Security+, and CCNA, while working on personal projects and applied learning in the field.
+I’m passionate about security architecture, hands-on systems work, and building tools that improve processes. I’m currently sharpening my skills with python, while working on personal homelab projects.
 
-🛠️ Tools I’m learning: Python, PowerShell, Bash, Cisco, and more.
-📚 Always curious. Always building.
+🛠️ Tools I’m learning: Python, Powershell, Bash
 
 
 
